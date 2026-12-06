@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-05T18:52:13.826Z",
+  "updatedAt": "2026-12-06T18:49:22.123Z",
   "sources": {
     "espn": true
   },
@@ -6083,19 +6083,6 @@
       "awayPoints": 0
     },
     {
-      "id": "401917598",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2136",
-      "venue": "Chiles Center",
-      "homeTeam": "Portland Pilots",
-      "awayTeam": "Pepperdine Waves",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
       "id": "401911422",
       "week": "",
       "startDate": "2027-01-02T05:00Z",
@@ -6170,6 +6157,19 @@
       "venue": "Cintas Center",
       "homeTeam": "Xavier Musketeers",
       "awayTeam": "Seton Hall Pirates",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401918105",
+      "week": "",
+      "startDate": "2027-01-02T17:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "1964",
+      "venue": "JMA Wireless Dome",
+      "homeTeam": "Syracuse Orange",
+      "awayTeam": "Georgia Tech Yellow Jackets",
       "homePoints": 0,
       "awayPoints": 0
     }
