@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-18T16:27:01.814Z",
+  "updatedAt": "2026-12-19T15:33:22.123Z",
   "sources": {
     "espn": true
   },
@@ -5849,19 +5849,6 @@
   },
   "games": [
     {
-      "id": "401922526",
-      "week": "",
-      "startDate": "2027-01-01T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2022",
-      "venue": "CFSB Center",
-      "homeTeam": "Murray State Racers",
-      "awayTeam": "Drake Bulldogs",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
       "id": "401924865",
       "week": "",
       "startDate": "2027-01-01T19:00Z",
@@ -5975,6 +5962,19 @@
       "venue": "The Dedmon Center",
       "homeTeam": "Radford Highlanders",
       "awayTeam": "Presbyterian Blue Hose",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401922526",
+      "week": "",
+      "startDate": "2027-01-01T21:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "2022",
+      "venue": "CFSB Center",
+      "homeTeam": "Murray State Racers",
+      "awayTeam": "Drake Bulldogs",
       "homePoints": 0,
       "awayPoints": 0
     },
