@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-20T15:46:04.249Z",
+  "updatedAt": "2026-12-21T19:53:55.957Z",
   "sources": {
     "espn": true
   },
@@ -6109,6 +6109,19 @@
       "awayPoints": 0
     },
     {
+      "id": "401902306",
+      "week": "",
+      "startDate": "2027-01-02T17:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "1991",
+      "venue": "Lloyd Noble Center",
+      "homeTeam": "Oklahoma Sooners",
+      "awayTeam": "Kentucky Wildcats",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
       "id": "401922772",
       "week": "",
       "startDate": "2027-01-02T17:00Z",
@@ -6157,19 +6170,6 @@
       "venue": "Cintas Center",
       "homeTeam": "Xavier Musketeers",
       "awayTeam": "Seton Hall Pirates",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401918105",
-      "week": "",
-      "startDate": "2027-01-02T17:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "1964",
-      "venue": "JMA Wireless Dome",
-      "homeTeam": "Syracuse Orange",
-      "awayTeam": "Georgia Tech Yellow Jackets",
       "homePoints": 0,
       "awayPoints": 0
     }
