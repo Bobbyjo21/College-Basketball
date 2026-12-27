@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-26T16:35:39.134Z",
+  "updatedAt": "2026-12-27T17:02:44.815Z",
   "sources": {
     "espn": true
   },
@@ -6018,45 +6018,6 @@
       "awayPoints": 0
     },
     {
-      "id": "401928364",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2165",
-      "venue": "H&PE Arena",
-      "homeTeam": "Texas Southern Tigers",
-      "awayTeam": "Southern Jaguars",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401926122",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2027",
-      "venue": "William J. Nicks Building",
-      "homeTeam": "Prairie View A&M Panthers",
-      "awayTeam": "Grambling Tigers",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401925929",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "1978",
-      "venue": "Burr Gymnasium",
-      "homeTeam": "Howard Bison",
-      "awayTeam": "South Carolina State Bulldogs",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
       "id": "401925845",
       "week": "",
       "startDate": "2027-01-02T05:00Z",
@@ -6066,32 +6027,6 @@
       "venue": "Hill Field House",
       "homeTeam": "Morgan State Bears",
       "awayTeam": "Maryland Eastern Shore Hawks",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401925719",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2205",
-      "venue": "Al Lawson Center",
-      "homeTeam": "Florida A&M Rattlers",
-      "awayTeam": "Bethune-Cookman Wildcats",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401911422",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2192",
-      "venue": "Provident Credit Union Event Center",
-      "homeTeam": "San José State Spartans",
-      "awayTeam": "Hawai'i Rainbow Warriors",
       "homePoints": 0,
       "awayPoints": 0
     },
@@ -6170,6 +6105,71 @@
       "venue": "Carver-Hawkeye Arena",
       "homeTeam": "Iowa Hawkeyes",
       "awayTeam": "Ohio State Buckeyes",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401920585",
+      "week": "",
+      "startDate": "2027-01-02T17:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "1973",
+      "venue": "Cintas Center",
+      "homeTeam": "Xavier Musketeers",
+      "awayTeam": "Seton Hall Pirates",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401918105",
+      "week": "",
+      "startDate": "2027-01-02T17:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "1964",
+      "venue": "JMA Wireless Dome",
+      "homeTeam": "Syracuse Orange",
+      "awayTeam": "Georgia Tech Yellow Jackets",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401913273",
+      "week": "",
+      "startDate": "2027-01-02T17:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "4485",
+      "venue": "Kennedy Family Athletic Complex",
+      "homeTeam": "UMass Lowell River Hawks",
+      "awayTeam": "New Hampshire Wildcats",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401905219",
+      "week": "",
+      "startDate": "2027-01-02T17:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "1906",
+      "venue": "John W. Pope Jr. Convocation Center",
+      "homeTeam": "Campbell Fighting Camels",
+      "awayTeam": "Towson Tigers",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401927217",
+      "week": "",
+      "startDate": "2027-01-02T17:30Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "2051",
+      "venue": "Siegel Center",
+      "homeTeam": "VCU Rams",
+      "awayTeam": "Duquesne Dukes",
       "homePoints": 0,
       "awayPoints": 0
     }
