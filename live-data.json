@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-29T18:13:33.656Z",
+  "updatedAt": "2026-12-30T17:53:30.465Z",
   "sources": {
     "espn": true
   },
@@ -6018,19 +6018,6 @@
       "awayPoints": 0
     },
     {
-      "id": "401925845",
-      "week": "",
-      "startDate": "2027-01-02T05:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "2021",
-      "venue": "Hill Field House",
-      "homeTeam": "Morgan State Bears",
-      "awayTeam": "Maryland Eastern Shore Hawks",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
       "id": "401922769",
       "week": "",
       "startDate": "2027-01-02T17:00Z",
@@ -6053,19 +6040,6 @@
       "venue": "Fifth Third Arena (OH)",
       "homeTeam": "Cincinnati Bearcats",
       "awayTeam": "Texas Tech Red Raiders",
-      "homePoints": 0,
-      "awayPoints": 0
-    },
-    {
-      "id": "401902306",
-      "week": "",
-      "startDate": "2027-01-02T17:00Z",
-      "completed": false,
-      "neutralSite": false,
-      "venueId": "1991",
-      "venue": "Lloyd Noble Center",
-      "homeTeam": "Oklahoma Sooners",
-      "awayTeam": "Kentucky Wildcats",
       "homePoints": 0,
       "awayPoints": 0
     },
@@ -6170,6 +6144,32 @@
       "venue": "Siegel Center",
       "homeTeam": "VCU Rams",
       "awayTeam": "Duquesne Dukes",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401902308",
+      "week": "",
+      "startDate": "2027-01-02T18:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "5168",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "homeTeam": "Ole Miss Rebels",
+      "awayTeam": "Georgia Bulldogs",
+      "homePoints": 0,
+      "awayPoints": 0
+    },
+    {
+      "id": "401920781",
+      "week": "",
+      "startDate": "2027-01-02T18:00Z",
+      "completed": false,
+      "neutralSite": false,
+      "venueId": "2132",
+      "venue": "Kirby Sports Center",
+      "homeTeam": "Lafayette Leopards",
+      "awayTeam": "Colgate Raiders",
       "homePoints": 0,
       "awayPoints": 0
     }
